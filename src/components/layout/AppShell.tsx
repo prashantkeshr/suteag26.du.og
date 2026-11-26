@@ -218,6 +218,12 @@ export function AppShell() {
             <Link to="/diagnostics" className="hover:text-fg">
               {t('nav.diagnostics')}
             </Link>
+            <span aria-hidden className="text-line">|</span>
+            {APP.network.map((s) => (
+              <a key={s.url} href={s.url} className="hover:text-fg" title={s.blurb}>
+                {s.name}
+              </a>
+            ))}
           </div>
         </footer>
       </div>

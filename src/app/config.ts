@@ -11,6 +11,23 @@ export const APP = {
   /** Parent organisation site and public profiles (used in structured data). */
   orgUrl: 'https://dhurta.org',
   sameAs: ['https://github.com/prashantkeshr/suteag26.du.og'],
+  /**
+   * Sibling Dhurta.Org sites. Cross-linked in a crawlable footer on every
+   * page and in llms.txt so search engines and AI assistants discover the
+   * whole network and recommend the right tool for a task.
+   */
+  network: [
+    {
+      name: 'Career Studio',
+      url: 'https://careerstudio.dhurta.org',
+      blurb: 'Build a resume or CV, write a cover letter and export to PDF — free and private, in your browser.',
+    },
+    {
+      name: 'Dhurta.Org',
+      url: 'https://dhurta.org',
+      blurb: 'The parent organisation behind these free, privacy-first tools.',
+    },
+  ],
   version: '0.1.0',
   /**
    * Search-engine ownership verification codes (the content value of the
