@@ -69,10 +69,12 @@ export const TOOL_LOADERS: Record<string, Loader> = {
   'slug-generator': () => import('./text/SlugTool'),
   'lorem-ipsum': () => import('./text/LoremTool'),
   'text-diff': () => import('./text/TextDiffTool'),
+  'text-to-speech': () => import('./text/TextToSpeechTool'),
 
   // Documents
   'markdown-editor': markdown,
   'markdown-to-pdf': markdown,
+  'html-to-markdown': () => import('./documents/HtmlToMarkdownTool'),
   'text-to-pdf': () => import('./documents/TextToPdfTool'),
 
   // Developer
@@ -105,6 +107,7 @@ export const TOOL_LOADERS: Record<string, Loader> = {
   // Data
   'csv-to-json': csvJson,
   'json-to-csv': csvJson,
+  'csv-to-excel': () => import('./data/CsvExcelTool'),
   'csv-viewer': () => import('./data/CsvEditorTool'),
   'spreadsheet-viewer': () => import('./data/SpreadsheetTool'),
   'presentation-info': () => import('./data/PresentationTool'),

@@ -4,7 +4,7 @@ import {
   Fingerprint, FlipHorizontal2, Folder, GitCompare, Globe, Hash, Image, Info, KeyRound, KeySquare, Landmark, LayoutGrid,
   LetterText, Link, Link2, ListChecks, ListFilter, ListOrdered, Lock, Minimize2, PackageOpen, Palette, PenTool, Percent, Pilcrow,
   Presentation, QrCode, Receipt, Regex, Repeat, Replace, RotateCw, Ruler, Scaling, ScanLine, ScanText, Scissors,
-  ShieldCheck, Sheet, Sparkles, Stamp, StickyNote, Table, Timer, TrendingUp, Type, Wrench, type LucideIcon,
+  ShieldCheck, Sheet, Sparkles, Stamp, StickyNote, Table, Timer, TrendingUp, Type, Volume2, FileSpreadsheet, Wrench, type LucideIcon,
 } from 'lucide-react';
 
 /**
@@ -17,7 +17,7 @@ const ICONS: Record<string, LucideIcon> = {
   Fingerprint, FlipHorizontal2, Folder, GitCompare, Globe, Hash, Image, Info, KeyRound, KeySquare, Landmark, LayoutGrid,
   LetterText, Link, Link2, ListChecks, ListFilter, ListOrdered, Lock, Minimize2, PackageOpen, Palette, PenTool, Percent, Pilcrow,
   Presentation, QrCode, Receipt, Regex, Repeat, Replace, RotateCw, Ruler, Scaling, ScanLine, ScanText, Scissors,
-  ShieldCheck, Sheet, Sparkles, Stamp, StickyNote, Table, Timer, TrendingUp, Type,
+  ShieldCheck, Sheet, Sparkles, Stamp, StickyNote, Table, Timer, TrendingUp, Type, Volume2, FileSpreadsheet,
 };
 
 export const hasIcon = (name: string) => name in ICONS;
