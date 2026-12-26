@@ -35,6 +35,7 @@ export const TOOL_LOADERS: Record<string, Loader> = {
   'image-watermark': () => import('./image/ImageWatermarkTool'),
   'favicon-generator': () => import('./image/FaviconTool'),
   'photopea': () => import('./image/PhotopeaTool'),
+  'sketch': () => import('./image/SketchTool'),
   'image-info': () => import('./image/ImageInfoTool'),
   'heic-converter': () => import('./image/HeicTool'),
   'image-metadata': () => import('./image/MetadataEditorTool'),
