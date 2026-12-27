@@ -1,6 +1,6 @@
 import {
   Activity, AppWindow, Barcode, Binary, Blend, Braces, Briefcase, Calculator, CalendarDays, Clock, CaseSensitive, Code, Combine, Crop, Dices,
-  Eraser, ExternalLink, FileArchive, FileCode, FileImage, FileJson, FileMinus, FilePen, FileSearch, FileText, FileType,
+  Eraser, Eye, ExternalLink, FileArchive, FileCode, FileImage, FileJson, FileMinus, FilePen, FileSearch, FileText, FileType,
   Fingerprint, FlipHorizontal2, Folder, GitCompare, Globe, Hash, Image, Info, KeyRound, KeySquare, Landmark, LayoutGrid,
   LetterText, Link, Link2, ListChecks, ListFilter, ListOrdered, Lock, Minimize2, PackageOpen, Palette, PenTool, Percent, Pilcrow,
   Presentation, QrCode, Receipt, Regex, Repeat, Replace, RotateCw, Ruler, Scaling, ScanLine, ScanText, Scissors,
@@ -13,7 +13,7 @@ import {
  */
 const ICONS: Record<string, LucideIcon> = {
   Activity, AppWindow, Barcode, Binary, Blend, Braces, Briefcase, Calculator, CalendarDays, Clock, CaseSensitive, Code, Combine, Crop, Dices,
-  Eraser, ExternalLink, FileArchive, FileCode, FileImage, FileJson, FileMinus, FilePen, FileSearch, FileText, FileType,
+  Eraser, Eye, ExternalLink, FileArchive, FileCode, FileImage, FileJson, FileMinus, FilePen, FileSearch, FileText, FileType,
   Fingerprint, FlipHorizontal2, Folder, GitCompare, Globe, Hash, Image, Info, KeyRound, KeySquare, Landmark, LayoutGrid,
   LetterText, Link, Link2, ListChecks, ListFilter, ListOrdered, Lock, Minimize2, PackageOpen, Palette, PenTool, Percent, Pilcrow,
   Presentation, QrCode, Receipt, Regex, Repeat, Replace, RotateCw, Ruler, Scaling, ScanLine, ScanText, Scissors,

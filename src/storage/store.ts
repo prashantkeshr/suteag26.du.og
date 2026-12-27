@@ -16,8 +16,6 @@ export interface Settings {
   historyEnabled: boolean;
   /** Load the external Photopea editor without asking first. */
   photopeaAutoLoad: boolean;
-  /** Load the external Excalidraw sketch board without asking first. */
-  sketchAutoLoad: boolean;
 }
 
 export interface HistoryEntry {
@@ -57,7 +55,6 @@ export const DEFAULT_SETTINGS: Settings = {
   filenameSuffix: true,
   historyEnabled: true,
   photopeaAutoLoad: false,
-  sketchAutoLoad: false,
 };
 
 const persist = (key: string, value: unknown) => void kvSet(key, value);
