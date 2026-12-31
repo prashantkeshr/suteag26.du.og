@@ -1,4 +1,5 @@
 import { sanitizeFilename, uniqueNames } from '@/utils/filename';
+import { tellDiya } from '@/connect/diya';
 
 export interface OutputFile {
   name: string;
@@ -14,6 +15,7 @@ type SavePickerWindow = Window & {
 
 /** Standard browser download. The object URL is revoked after the download starts. */
 export function downloadBlob(blob: Blob, name: string): void {
+  tellDiya(blob, sanitizeFilename(name));
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
